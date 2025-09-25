@@ -1,0 +1,33 @@
+.temp-card {
+  width: 250px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.temp-card:hover {
+  transform: scale(1.05);
+  box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Hot Gradient */
+.hot {
+  background: linear-gradient(135deg, #ff4e50, #f9d423);
+}
+
+/* Cold Gradient */
+.cold {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* Normal Gradient */
+.normal {
+  background: linear-gradient(135deg, #56ab2f, #a8e063);
+}
